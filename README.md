@@ -129,7 +129,6 @@ Fine-tuning한 모델을 **FastAPI · Celery · Docker**로 서비스하고, **N
 </table>
 
 <a href="https://github.com/hxxdxm/TrueHue"><img src="https://img.shields.io/badge/Repository-1F2D3A?style=flat-square&logo=github" alt="repository"/></a>
-<a href="https://www.figma.com/design/hzU3DnxlzOEoPqqOxaFbez/TrueHue-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4?node-id=0-1"><img src="https://img.shields.io/badge/Portfolio-Figma-B08A3E?style=flat-square&logo=figma&logoColor=white" alt="figma portfolio"/></a>
 
 <br/>
 
