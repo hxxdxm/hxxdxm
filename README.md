@@ -130,6 +130,26 @@ Fine-tuning한 모델을 **FastAPI · Celery · Docker**로 서비스하고, **N
 
 <a href="https://github.com/hxxdxm/TrueHue"><img src="https://img.shields.io/badge/Repository-1F2D3A?style=flat-square&logo=github" alt="repository"/></a>
 
+
+<div align="right"><a href="#top"><sub><b>↑ 맨 위로</b></sub></a></div>
+
+<br/>
+
+<a href="https://github.com/hxxdxm/SoriGyeol"><img src="assets/project-05.svg" width="100%" alt="05 소리결: 청각장애인 · 난청인이 놓치기 쉬운 사이렌과 경적을 폰이 듣고 진동과 화면으로 먼저 알리는 웹 앱을 만들고, 한국 경적 재현율을 0.753에서 0.946으로 높였습니다."/></a>
+
+<table>
+<tr><td width="96" nowrap><b>기간</b></td><td>2026.11.16 ~ 12.14 (4주) · 12.23 1차 마무리</td></tr>
+<tr><td width="96" nowrap><b>핵심 성과 (팀)</b></td><td>한국 경적 재현율 <b>0.753 → 0.946</b> · 사이렌 <b>0.871 → 0.992</b> · 오알림은 시간당 0.35회로 그대로 · 소음이 소리만큼 클 때(SNR 0dB) 경적 <b>0.382 → 0.764</b></td></tr>
+<tr><td width="96" nowrap><b>문제</b></td><td>청각장애인 · 난청인은 걸을 때 <b>뒤에서 오는 사이렌 · 경적</b>을 놓치기 쉽고, 화면으로만 알리면 걷다가 화면을 봐야 해서 오히려 위험합니다.</td></tr>
+<tr><td width="96" nowrap><b>수행</b></td><td>Google <b>YAMNet</b> 임베딩 1,024개 → AI Hub 한국 도시 소리로 학습한 <b>작은 분류기</b>가 사이렌 · 경적 · 배경을 판단 · 최근 3번 중 2번 넘을 때만 확정해 <b>진동 먼저</b>, 화면으로 알림</td></tr>
+<tr><td width="96" nowrap><b>내 역할</b></td><td>2인 팀 · <b>웹 · 화면 · 배포</b> 담당 — 학습된 분류기를 <b>브라우저에 적용</b> · 점수를 실제 확률로 바꿔 <b>확실 · 보통 · 낮음</b> 표시 · 알림 화면 · "가까워지는 중" 표시 · 소리 이름 521개 한국어화 · <b>PWA</b> · GitHub Pages 자동 배포</td></tr>
+<tr><td width="96" nowrap><b>서비스</b></td><td>설치 없이 여는 웹 앱 · <b>서버 없이 폰 안에서만</b> 계산 · Galaxy S22에서 0.5초마다 <b>36ms</b> · 한 번 연 뒤에는 오프라인에서도 동작</td></tr>
+<tr><td width="96" nowrap><b>한계</b></td><td>test가 학습 데이터와 같은 AI Hub 녹음이라 실제 거리보다 좋게 나왔을 수 있어, <b>실제 거리 녹음 평가</b>를 다음 단계로 준비</td></tr>
+<tr><td width="96" nowrap><b>기술</b></td><td><code>JavaScript</code> <code>Web Audio API</code> <code>MediaPipe</code> <code>YAMNet</code> <code>PWA</code> <code>GitHub Actions</code> <code>PyTorch</code></td></tr>
+</table>
+
+<a href="https://github.com/hxxdxm/SoriGyeol"><img src="https://img.shields.io/badge/Repository-1F2D3A?style=flat-square&logo=github" alt="repository"/></a> <a href="https://simpson92.github.io/SoriGyeol/"><img src="https://img.shields.io/badge/Live_Site-A65F4C?style=flat-square&logo=githubpages&logoColor=white" alt="소리결 사이트"/></a>
+
 <br/>
 
 #### 🗂️ 그 밖의 활동

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="05 소리결: 청각장애인 · 난청인이 놓치기 쉬운 사이렌과 경적을 폰이 듣고 진동과 화면으로 먼저 알리는 웹 앱을 만들고, 한국 경적 재현율을 0.753에서 0.946으로 높였습니다. 핵심 성과 0.946 한국 경적 재현율">
+  <defs>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#3D5266" flood-opacity="0.13"/></filter>
+    <clipPath id="cl"><rect x="12" y="12" width="1176" height="176" rx="24"/></clipPath>
+    <style>
+      .ko { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+      .en { font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+  <g filter="url(#sh)"><rect x="12" y="12" width="1176" height="176" rx="24" fill="#FFFFFF" stroke="#DDE6E0"/></g>
+  <g clip-path="url(#cl)">
+    <rect x="12" y="12" width="132" height="176" fill="#A65F4C"/>
+    <rect x="900" y="12" width="288" height="176" fill="#F7EAE5"/>
+  </g>
+  <text x="78" y="112" text-anchor="middle" class="en" font-size="54" font-weight="800" fill="#FFFFFF">05</text>
+  <text x="78" y="140" text-anchor="middle" class="en" font-size="11" font-weight="700" letter-spacing="2" fill="#FFFFFF" opacity="0.8">PROJECT</text>
+
+  <text x="176" y="50" class="en" font-size="12.5" font-weight="800" letter-spacing="2.5" fill="#A65F4C">AUDIO AI · ACCESSIBILITY WEB APP</text>
+  <text x="176" y="86" class="ko" font-size="27" font-weight="800" fill="#1F2D3A">소리결</text>
+  <rect x="268" y="66" width="65" height="26" rx="13" fill="none" stroke="#A65F4C" stroke-opacity="0.45"/><text x="300.5" y="84" text-anchor="middle" class="ko" font-size="13" font-weight="600" fill="#A65F4C">2인 팀</text>
+  <rect x="341" y="66" width="112" height="26" rx="13" fill="none" stroke="#A65F4C" stroke-opacity="0.45"/><text x="397" y="84" text-anchor="middle" class="ko" font-size="13" font-weight="600" fill="#A65F4C">웹 · 배포 담당</text>
+  <rect x="461" y="66" width="74" height="26" rx="13" fill="none" stroke="#A65F4C" stroke-opacity="0.45"/><text x="498" y="84" text-anchor="middle" class="ko" font-size="13" font-weight="600" fill="#A65F4C">YAMNet</text>
+  <rect x="543" y="66" width="54" height="26" rx="13" fill="none" stroke="#A65F4C" stroke-opacity="0.45"/><text x="570" y="84" text-anchor="middle" class="ko" font-size="13" font-weight="600" fill="#A65F4C">PWA</text>
+  <text x="176" y="132" class="ko" font-size="17.5" font-weight="500" fill="#2B3B48">청각장애인 · 난청인이 놓치기 쉬운 사이렌과 경적을 폰이 듣고 진동과 화면으로</text>
+  <text x="176" y="160" class="ko" font-size="17.5" font-weight="500" fill="#2B3B48">먼저 알리는 웹 앱을 만들고, 한국 경적 재현율을 0.753에서 0.946으로 높였습니다.</text>
+
+  <text x="1044" y="98" text-anchor="middle" class="en" font-size="58" font-weight="800" fill="#A65F4C">0.946</text>
+  <text x="1044" y="132" text-anchor="middle" class="ko" font-size="16" font-weight="700" fill="#1F2D3A">한국 경적 재현율</text>
+  <text x="1044" y="156" text-anchor="middle" class="ko" font-size="14" fill="#5A6B78">YAMNet 기준선 0.753 대비 +0.193</text>
+</svg>
